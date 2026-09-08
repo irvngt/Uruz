@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#031e28" />
+    <title>URUZ | Agencia de producción, diseño y marketing</title>
+    <meta name="description" content="Agencia URUZ: fotografía, video, diseño gráfico, campañas de marketing y manejo de redes. Contratación directa para marcas." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Uruz, inicio">
+          <img src="Logo editable variaciones_logo.svg" alt="Uruz" />
+        </a>
+        <div class="topbar-actions">
+          <div class="status"><span class="status-dot"></span> Disponible para proyectos</div>
+          <a class="nav-cta" href="#contratar">Solicitar propuesta…</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">01 / Agencia creativa</p>
+            <h1>Producción,<br /><em>diseño</em><br />y marketing.</h1>
+            <p class="intro">Somos URUZ, una agencia de producción y comunicación. Fotografía, video, diseño gráfico, campañas y redes para marcas que quieren verse y venderse mejor.</p>
+            <a class="btn-primary hero-cta" href="#contratar">Solicitar propuesta…</a>
+          </div>
+
+          <div class="hero-mark" aria-hidden="true">
+            <div class="mark-ring ring-one"></div>
+            <div class="mark-ring ring-two"></div>
+            <div class="mark-cross cross-one"></div>
+            <div class="mark-cross cross-two"></div>
+            <span class="mark-number">U / 01</span>
+            <div class="corner corner-top"></div>
+            <div class="corner corner-bottom"></div>
+          </div>
+        </section>
+
+        <section class="services" aria-labelledby="servicios-title">
+          <p class="eyebrow">02 / Qué hacemos</p>
+          <h2 id="servicios-title">Servicios para marcas y negocios</h2>
+          <ul class="service-grid">
+            <li>
+              <span>01</span>
+              <strong>Fotografía y video</strong>
+              <p>Producción visual para producto, espacios, eventos y contenido de marca.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <strong>Diseño gráfico</strong>
+              <p>Identidad, piezas digitales e impresas con criterio de marca.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <strong>Campañas de marketing / publicidad</strong>
+              <p>Estrategia y ejecución para dar visibilidad y resultados.</p>
+            </li>
+            <li>
+              <span>04</span>
+              <strong>Manejo de redes sociales</strong>
+              <p>Contenido, calendario y comunidad con voz de marca.</p>
+            </li>
+            <li>
+              <span>05</span>
+              <strong>Servicio integral</strong>
+              <p>Combinamos producción, diseño y marketing en un solo equipo.</p>
+            </li>
+            <li>
+              <span>06</span>
+              <strong>Desarrollo web</strong>
+              <p>Desarrollo de sitios web personalizados y funcionales para tu negocio.</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="hire" id="contratar" aria-labelledby="hire-title">
+          <div class="hire-card">
+            <p class="eyebrow">03 / Contratación</p>
+            <h2 id="hire-title">Quiero contratar el servicio</h2>
+            <p class="hire-lead">¿Listo para trabajar con nosotros? Completa tus datos y te contactaremos para cerrar los detalles y arrancar tu proyecto.</p>
+
+            <form class="hire-form" id="hire-form" novalidate>
+              <div class="field-grid">
+                <label class="field">
+                  <span>Nombre completo <i>*</i></span>
+                  <input type="text" name="nombre" autocomplete="name" required />
+                </label>
+                <label class="field">
+                  <span>Empresa / Marca <i>*</i></span>
+                  <input type="text" name="empresa" autocomplete="organization" required />
+                </label>
+                <label class="field">
+                  <span>Correo electrónico <i>*</i></span>
+                  <input type="email" name="correo" autocomplete="email" required />
+                </label>
+                <label class="field">
+                  <span>Teléfono / WhatsApp <i>*</i></span>
+                  <input type="tel" name="telefono" autocomplete="tel" required />
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Giro o industria <i>*</i></span>
+                <select name="giro" required>
+                  <option value="" selected>Selecciona una opción</option>
+                  <option value="Restaurante">Restaurante</option>
+                  <option value="Hotelería / Turismo">Hotelería / Turismo</option>
+                  <option value="Inmobiliaria / Desarrollo">Inmobiliaria / Desarrollo</option>
+                  <option value="Retail / Comercio">Retail / Comercio</option>
+                  <option value="Eventos">Eventos</option>
+                  <option value="Corporativo">Corporativo</option>
+                  <option value="Otro">Otro</option>
+                </select>
+              </label>
+
+              <fieldset class="field services-field">
+                <legend>Servicio que te interesa <i>*</i></legend>
+                <label class="check-row">
+                  <input type="checkbox" name="servicios" value="Fotografía y video" />
+                  <span>Fotografía y video</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" name="servicios" value="Diseño gráfico" />
+                  <span>Diseño gráfico</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" name="servicios" value="Campañas de marketing / publicidad" />
+                  <span>Campañas de marketing / publicidad</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" name="servicios" value="Manejo de redes sociales" />
+                  <span>Manejo de redes sociales</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" name="servicios" value="Servicio integral (combinación)" />
+                  <span>Servicio integral (combinación)</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" name="servicios" value="Desarrollo web" />
+                  <span>Desarrollo web</span>
+                </label>
+                <p class="field-error" id="services-error" hidden>Selecciona al menos un servicio.</p>
+              </fieldset>
+
+              <label class="field">
+                <span>Cuéntanos sobre tu proyecto (opcional)</span>
+                <textarea name="proyecto" rows="5" placeholder="¿Qué necesitas? Fecha tentativa, presupuesto aproximado, referencias o cualquier detalle que nos ayude a entender tu proyecto..."></textarea>
+              </label>
+
+              <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <button class="btn-primary" type="submit" id="submit-btn">Solicitar propuesta…</button>
+              <p class="form-note">Al enviar, un miembro de nuestro equipo te contactará en menos de 24 horas para confirmar la contratación.</p>
+              <p class="form-status" id="form-status" role="status" hidden></p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Listos para producir<span class="yellow-dot">.</span></p>
+        <p class="coordinates">21° 09' 38" N &nbsp; / &nbsp; 86° 50' 51" O o W</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
