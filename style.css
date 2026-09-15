@@ -28,7 +28,7 @@ body {
     var(--ink);
 }
 
-.topbar, .footer, .services, .hire {
+.topbar, .footer, .services, .clients, .hire {
   width: min(1280px, calc(100% - 88px));
   margin: 0 auto;
 }
@@ -121,7 +121,7 @@ h1 em { color: var(--sun); font-style: normal; }
 .corner-bottom { bottom: -9px; left: 16%; border-bottom: 2px solid; border-left: 2px solid; }
 
 .services { padding: 24px 0 72px; border-top: 1px solid var(--line); }
-.services h2, .hire h2 {
+.services h2, .clients h2, .hire h2 {
   margin: 0 0 28px;
   font-size: clamp(2rem, 4vw, 3.2rem);
   letter-spacing: -.04em;
@@ -147,6 +147,40 @@ h1 em { color: var(--sun); font-style: normal; }
 .service-grid span { display: block; color: var(--sun); font-size: 10px; margin-bottom: 16px; }
 .service-grid strong { display: block; font-size: 18px; letter-spacing: -.02em; margin-bottom: 10px; }
 .service-grid p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+
+.clients { padding: 8px 0 80px; border-top: 1px solid var(--line); }
+
+.logo-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.logo-grid li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 calc(25% - 14px);
+  max-width: calc(25% - 11px);
+  min-height: 118px;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(5, 28, 36, 0.45);
+}
+
+.logo-grid img {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  max-height: 72px;
+  object-fit: contain;
+  mix-blend-mode: lighten;
+}
 
 .hire { padding: 0 0 88px; }
 .hire-card {
@@ -242,10 +276,11 @@ h1 em { color: var(--sun); font-style: normal; }
 @media (max-width: 1100px) {
   .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .service-grid li:last-child { grid-column: 1 / -1; }
+  .logo-grid li { flex-basis: calc(33.333% - 14px); max-width: calc(33.333% - 10px); }
 }
 
 @media (max-width: 700px) {
-  .topbar, .hero, .footer, .services, .hire { width: min(100% - 40px, 1280px); }
+  .topbar, .hero, .footer, .services, .clients, .hire { width: min(100% - 40px, 1280px); }
   .topbar { height: 86px; }
   .brand { width: 76px; }
   .status { display: none; }
@@ -257,6 +292,7 @@ h1 em { color: var(--sun); font-style: normal; }
   .hero-mark { align-self: center; width: min(76vw, 360px); margin: 20px 0 66px; }
   .service-grid { grid-template-columns: 1fr; }
   .service-grid li:last-child { grid-column: auto; }
+  .logo-grid li { flex-basis: calc(50% - 14px); max-width: calc(50% - 7px); min-height: 96px; padding: 14px 12px; }
   .hire-card { padding: 28px 20px 24px; }
   .field-grid { grid-template-columns: 1fr; }
   .footer { height: 82px; font-size: 11px; }
