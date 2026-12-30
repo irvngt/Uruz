@@ -18,7 +18,7 @@
           <img src="Logo editable variaciones_logo.svg" alt="Uruz" />
         </a>
         <div class="topbar-actions">
-          <div class="status"><span class="status-dot"></span> Disponible para proyectos</div>
+          <div class="status"><span class="status-dot"></span> Abierta a proyectos</div>
           <a class="nav-cta" href="#contratar">Solicitar propuesta</a>
         </div>
       </header>
@@ -81,29 +81,53 @@
         </section>
 
 
+        <section class="clients" aria-labelledby="clientes-title">
+          <p class="eyebrow">04 / Marcas</p>
+          <h2 id="clientes-title">Marcas con las que hemos trabajado</h2>
+          <ul class="logo-grid">
+            <li><img src="logos/aqr.png" alt="Preparatoria AQR" /></li>
+            <li><img src="logos/blue-bay.png" alt="BlueBay Hotels &amp; Resorts Grand Esmeralda" /></li>
+            <li><img src="logos/ciudad-maderas.png" alt="Ciudad Maderas" /></li>
+            <li><img src="logos/la-parrilla.png" alt="La Parrilla" /></li>
+            <li><img src="logos/blue-diamond.png" alt="Blue Diamond Riviera Maya" /></li>
+            <li><img src="logos/link-shuttle.png" alt="Link Shuttle" /></li>
+            <li><img src="logos/cancun-sailing.png" alt="Cancun Sailing" /></li>
+            <li><img src="logos/mia-bacalar.png" alt="Mía Bacalar Luxury Resort &amp; Spa" /></li>
+            <li><img src="logos/mia-reef.png" alt="Mía Reef Isla Mujeres" /></li>
+            <li><img src="logos/rosewood.png" alt="Rosewood Mayakoba" /></li>
+            <li><img src="logos/toyota.png" alt="Toyota" /></li>
+            <li><img src="logos/zama.png" alt="Zama at the Beach" /></li>
+            <li><img src="logos/airbnb.png" alt="Airbnb" /></li>
+          </ul>
+        </section>
         <section class="hire" id="contratar" aria-labelledby="hire-title">
           <div class="hire-card">
             <p class="eyebrow">03 / Contratación</p>
             <h2 id="hire-title">Quiero contratar el servicio</h2>
-            <p class="hire-lead">¿Listo para trabajar con nosotros? Completa tus datos y te contactaremos para cerrar los detalles y arrancar tu proyecto.</p>
+            <p class="hire-lead">¿Listo para trabajar con nosotros? Completa tus datos y te contactaremos para confirmar el alcance, la disponibilidad, el presupuesto y los siguientes pasos.</p>
+            <p class="required-note">Los campos marcados con <i>*</i> son obligatorios.</p>
 
             <form class="hire-form" id="hire-form" novalidate>
               <div class="field-grid">
                 <label class="field">
                   <span>Nombre completo <i>*</i></span>
-                  <input type="text" name="nombre" autocomplete="name" required />
+                  <input type="text" name="nombre" autocomplete="name" maxlength="100" required />
+                  <p class="field-error" id="nombre-error" hidden></p>
                 </label>
                 <label class="field">
                   <span>Empresa / Marca <i>*</i></span>
-                  <input type="text" name="empresa" autocomplete="organization" required />
+                  <input type="text" name="empresa" autocomplete="organization" maxlength="150" required />
+                  <p class="field-error" id="empresa-error" hidden></p>
                 </label>
                 <label class="field">
                   <span>Correo electrónico <i>*</i></span>
-                  <input type="email" name="correo" autocomplete="email" required />
+                  <input type="email" name="correo" autocomplete="email" maxlength="254" required />
+                  <p class="field-error" id="correo-error" hidden></p>
                 </label>
                 <label class="field">
                   <span>Teléfono / WhatsApp <i>*</i></span>
-                  <input type="tel" name="telefono" autocomplete="tel" required />
+                  <input type="tel" name="telefono" autocomplete="tel" maxlength="40" required />
+                  <p class="field-error" id="telefono-error" hidden></p>
                 </label>
               </div>
 
@@ -119,9 +143,10 @@
                   <option value="Corporativo">Corporativo</option>
                   <option value="Otro">Otro</option>
                 </select>
+                <p class="field-error" id="giro-error" hidden></p>
               </label>
 
-              <fieldset class="field services-field">
+              <fieldset class="field services-field" id="services-field" aria-describedby="services-error">
                 <legend>Servicio que te interesa <i>*</i></legend>
                 <label class="check-row">
                   <input type="checkbox" name="servicios" value="Fotografía y video" />
@@ -147,7 +172,7 @@
                   <input type="checkbox" name="servicios" value="Desarrollo web" />
                   <span>Desarrollo web</span>
                 </label>
-                <p class="field-error" id="services-error" hidden>Selecciona al menos un servicio.</p>
+                <p class="field-error" id="services-error" role="alert" hidden>Selecciona al menos un servicio.</p>
               </fieldset>
 
               <label class="field">
@@ -160,33 +185,15 @@
               <button class="btn-primary" type="submit" id="submit-btn">Solicitar propuesta</button>
               <p class="form-note">Al enviar, un miembro de nuestro equipo te contactará en menos de 24 horas para confirmar la contratación.</p>
               <p class="form-status" id="form-status" role="status" hidden></p>
+              <button class="retry-btn" type="button" id="retry-btn" hidden>Intentar de nuevo</button>
             </form>
           </div>
-        </section>
-        <section class="clients" aria-labelledby="clientes-title">
-          <p class="eyebrow">04 / Marcas</p>
-          <h2 id="clientes-title">Marcas con las que hemos trabajado</h2>
-          <ul class="logo-grid">
-            <li><img src="logos/aqr.png" alt="Preparatoria AQR" /></li>
-            <li><img src="logos/blue-bay.png" alt="BlueBay Hotels &amp; Resorts Grand Esmeralda" /></li>
-            <li><img src="logos/ciudad-maderas.png" alt="Ciudad Maderas" /></li>
-            <li><img src="logos/la-parrilla.png" alt="La Parrilla" /></li>
-            <li><img src="logos/blue-diamond.png" alt="Blue Diamond Riviera Maya" /></li>
-            <li><img src="logos/link-shuttle.png" alt="Link Shuttle" /></li>
-            <li><img src="logos/cancun-sailing.png" alt="Cancun Sailing" /></li>
-            <li><img src="logos/mia-bacalar.png" alt="Mía Bacalar Luxury Resort &amp; Spa" /></li>
-            <li><img src="logos/mia-reef.png" alt="Mía Reef Isla Mujeres" /></li>
-            <li><img src="logos/rosewood.png" alt="Rosewood Mayakoba" /></li>
-            <li><img src="logos/toyota.png" alt="Toyota" /></li>
-            <li><img src="logos/zama.png" alt="Zama at the Beach" /></li>
-            <li><img src="logos/airbnb.png" alt="Airbnb" /></li>
-          </ul>
         </section>
       </main>
 
       <footer class="footer">
         <p>Listos para producir<span class="yellow-dot">.</span></p>
-        <p class="coordinates">21° 09' 38" N &nbsp; / &nbsp; 86° 50' 51" O o W</p>
+        <p class="coordinates">21° 09' 38" N &nbsp; / &nbsp; 86° 50' 51" O</p>
       </footer>
     </div>
     <script src="script.js"></script>
