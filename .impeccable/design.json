@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T19:00:41-06:00",
+  "title": "Design System: URUZ",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "#031e28",
+        "tonalRamp": [
+          "#020a0d",
+          "#031218",
+          "#031922",
+          "#03212c",
+          "#032b38",
+          "#1f4852",
+          "#5d7478",
+          "#a8b5b5"
+        ]
+      },
+      "sun": {
+        "role": "accent",
+        "displayName": "Sun",
+        "canonical": "#fabe4a",
+        "tonalRamp": [
+          "#5b4319",
+          "#84601f",
+          "#a77d29",
+          "#c89535",
+          "#e5aa3f",
+          "#f7b84a",
+          "#facb70",
+          "#fde2a5"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f6f2e9",
+        "tonalRamp": [
+          "#6d6a62",
+          "#89857d",
+          "#a39f96",
+          "#bbb7ad",
+          "#d0ccc2",
+          "#e1ddd3",
+          "#ece8de",
+          "#f8f5ec"
+        ]
+      },
+      "muted": {
+        "role": "muted",
+        "displayName": "Muted",
+        "canonical": "#a8b5b5",
+        "tonalRamp": [
+          "#263033",
+          "#3d4a4b",
+          "#536164",
+          "#697777",
+          "#7f8c8b",
+          "#96a3a2",
+          "#b5c0c0",
+          "#d2dad9"
+        ]
+      },
+      "line": {
+        "role": "structural",
+        "displayName": "Line",
+        "canonical": "rgba(246, 242, 233, 0.22)",
+        "tonalRamp": [
+          "rgba(246, 242, 233, 0.06)",
+          "rgba(246, 242, 233, 0.10)",
+          "rgba(246, 242, 233, 0.14)",
+          "rgba(246, 242, 233, 0.18)",
+          "rgba(246, 242, 233, 0.22)",
+          "rgba(246, 242, 233, 0.28)",
+          "rgba(246, 242, 233, 0.36)",
+          "rgba(246, 242, 233, 0.44)"
+        ]
+      },
+      "field": {
+        "role": "surface",
+        "displayName": "Field",
+        "canonical": "rgba(3, 14, 18, 0.55)",
+        "tonalRamp": [
+          "rgba(3, 14, 18, 0.20)",
+          "rgba(3, 14, 18, 0.26)",
+          "rgba(3, 14, 18, 0.32)",
+          "rgba(3, 14, 18, 0.38)",
+          "rgba(3, 14, 18, 0.55)",
+          "rgba(3, 14, 18, 0.65)",
+          "rgba(3, 14, 18, 0.75)",
+          "rgba(3, 14, 18, 0.85)"
+        ]
+      },
+      "error": {
+        "role": "feedback",
+        "displayName": "Error",
+        "canonical": "#f08a7a",
+        "tonalRamp": [
+          "#54271f",
+          "#76392f",
+          "#984b3f",
+          "#b85d50",
+          "#cf7060",
+          "#e17e6e",
+          "#ef9687",
+          "#fac7be"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headlines and the strongest brand statement."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles and major hierarchy."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Introductory and supporting prose."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Eyebrows, statuses, and technical metadata."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Compact navigation and utility actions."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "A decisive yellow action for proposal requests and form submission.",
+      "html": "<button class=\"ds-btn-primary\">Solicitar propuesta</button>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; min-width:0; border:0; border-radius:10px; background:#fabe4a; color:#031e28; font-family:'Space Grotesk',sans-serif; font-size:16px; font-weight:700; line-height:1.2; padding:16px 22px; cursor:pointer; } .ds-btn-primary:hover { filter:brightness(1.05); } .ds-btn-primary:focus-visible { outline:2px solid #f6f2e9; outline-offset:3px; } .ds-btn-primary:active { filter:brightness(.95); } .ds-btn-primary:disabled { opacity:.65; cursor:wait; }"
+    },
+    {
+      "name": "Navigation CTA",
+      "kind": "nav",
+      "refersTo": "nav-cta",
+      "description": "A compact monospaced action in the top navigation.",
+      "html": "<a class=\"ds-nav-cta\" href=\"#contratar\">Solicitar propuesta</a>",
+      "css": ".ds-nav-cta { display:inline-flex; border-radius:0; background:#fabe4a; color:#031e28; font-family:'DM Mono',monospace; font-size:10px; font-weight:400; letter-spacing:.08em; line-height:1.2; padding:10px 14px; text-decoration:none; text-transform:uppercase; } .ds-nav-cta:hover { filter:brightness(1.05); } .ds-nav-cta:focus-visible { outline:2px solid #f6f2e9; outline-offset:3px; } .ds-nav-cta:active { filter:brightness(.95); }"
+    },
+    {
+      "name": "Status",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "A quiet availability status with the sun accent.",
+      "html": "<div class=\"ds-status\"><span class=\"ds-status-dot\"></span>Disponible para proyectos</div>",
+      "css": ".ds-status { color:#a8b5b5; font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.08em; line-height:1.2; text-transform:uppercase; } .ds-status-dot { display:inline-block; width:8px; height:8px; margin-right:10px; border-radius:50%; background:#fabe4a; box-shadow:0 0 0 5px rgba(250,190,74,.12); }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Dark form control with a strong yellow focus state.",
+      "html": "<label class=\"ds-field\"><span>Correo electrónico <i>*</i></span><input type=\"email\" name=\"correo\" placeholder=\"nombre@empresa.com\" /></label>",
+      "css": ".ds-field { display:grid; gap:8px; color:#f6f2e9; font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:500; } .ds-field i { color:#fabe4a; font-style:normal; } .ds-field input { width:100%; border:1px solid rgba(246,242,233,.22); border-radius:10px; background:rgba(3,14,18,.55); color:#f6f2e9; font-family:'Space Grotesk',sans-serif; font-size:15px; padding:14px 16px; } .ds-field input::placeholder { color:rgba(168,181,181,.7); } .ds-field input:focus { outline:0; border-color:#fabe4a; }"
+    },
+    {
+      "name": "Checkbox Row",
+      "kind": "chip",
+      "refersTo": "",
+      "description": "A selectable service choice with a yellow selected border.",
+      "html": "<label class=\"ds-check-row\"><input type=\"checkbox\" checked /><span>Fotografía y video</span></label>",
+      "css": ".ds-check-row { display:flex; align-items:center; gap:12px; border:1px solid rgba(246,242,233,.22); border-radius:10px; background:rgba(3,14,18,.55); color:#f6f2e9; font-family:'Space Grotesk',sans-serif; font-size:15px; padding:14px 16px; cursor:pointer; } .ds-check-row:has(input:checked) { border-color:#fabe4a; } .ds-check-row input { width:16px; height:16px; margin:0; accent-color:#fabe4a; flex-shrink:0; }"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Numbered service summary with a technical label and muted detail.",
+      "html": "<article class=\"ds-service-card\"><span>01</span><strong>Fotografía y video</strong><p>Producción visual para producto, espacios, eventos y contenido de marca.</p></article>",
+      "css": ".ds-service-card { min-height:180px; border:1px solid rgba(246,242,233,.22); border-radius:14px; background:rgba(5,28,36,.45); color:#f6f2e9; padding:22px 20px 24px; } .ds-service-card span { display:block; color:#fabe4a; font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.08em; margin-bottom:16px; } .ds-service-card strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:18px; letter-spacing:-.02em; margin-bottom:10px; } .ds-service-card p { margin:0; color:#a8b5b5; font-family:'Space Grotesk',sans-serif; font-size:14px; line-height:1.5; }"
+    },
+    {
+      "name": "Logo Tile",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "A tonal grid tile for restrained brand marks.",
+      "html": "<div class=\"ds-logo-tile\"><span>MARCA</span></div>",
+      "css": ".ds-logo-tile { display:flex; align-items:center; justify-content:center; min-height:118px; border:1px solid rgba(246,242,233,.22); border-radius:14px; background:rgba(5,28,36,.45); color:#f6f2e9; padding:18px 22px; } .ds-logo-tile span { font-family:'DM Mono',monospace; font-size:10px; letter-spacing:.08em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Technical Atelier",
+    "overview": "URUZ presents itself as a precise, production-minded creative studio. The interface combines the visual authority of a technical blueprint with warm, cinematic yellow accents, keeping the brand direct without becoming ornamental. Dark field tones establish a disciplined canvas while oversized editorial type carries the strongest expression.\n\nThe system is technical and cinematic rather than playful or corporate. Geometric rings, crosshairs, numbering, and sparse coordinates add a studio-production character, while broad open space keeps the experience readable and confident.",
+    "keyCharacteristics": [
+      "Blueprint-like precision with warm sun-yellow emphasis",
+      "Oversized, tightly tracked typography",
+      "Thin technical dividers and rounded, tonal panels",
+      "Monospaced labels and coordinates for operational detail"
+    ],
+    "rules": [
+      {
+        "name": "The Single Signal Rule",
+        "body": "Reserve the sun-yellow color for decisive actions and the few moments that identify URUZ; do not use it for decorative volume.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tight Display Rule",
+        "body": "Keep display and headline tracking intentionally negative, but never compress body copy; supporting text remains readable at a 1.55 line-height.",
+        "section": "typography"
+      },
+      {
+        "name": "The Wide-Frame Rule",
+        "body": "Preserve the 1280px maximum and one-viewport editorial rhythm; mobile must retain generous spacing rather than simply shrinking desktop columns.",
+        "section": "layout"
+      },
+      {
+        "name": "Tonal Layering Rule",
+        "body": "Separate meaningful regions with borders and low-opacity fills, not heavy drop shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Controlled-Radius Rule",
+        "body": "Keep corners softened but secondary to the grid and typography; avoid pill shapes, except for circular geometry inside the hero mark.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do use Ink (#031e28) as the dominant canvas.",
+      "Do use Sun (#fabe4a) for actions, labels, and selected states.",
+      "Do use thin translucent Line borders to structure panels.",
+      "Do use Space Grotesk for display and supporting copy.",
+      "Do use DM Mono with 0.08em tracking for technical metadata."
+    ],
+    "donts": [
+      "Don't introduce additional accent colors outside Sun and the Error state.",
+      "Don't add heavy shadows or a generic card elevation system.",
+      "Don't replace monospaced eyebrows with large or prose-like labels.",
+      "Don't use pill-shaped buttons or controls.",
+      "Don't loosen the hero headline's tight negative tracking."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "6b63b4091e609b9944887f5793e71a9fbff57021f0aa7cf2f16088a9a49ac7ac"
+  }
+}
